@@ -1,2 +1,2 @@
 ## Class diagram
-![Class diagram](https://github.com/xtracko/dndtroops/blob/master/Class%20diagram%20fin.png)   
+![Class diagram](https://github.com/xtracko/dndtroops/blob/master/ClassDiagram%20final.png)   
